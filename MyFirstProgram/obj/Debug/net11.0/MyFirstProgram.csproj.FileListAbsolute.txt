@@ -1,0 +1,17 @@
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram.deps.json
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram.runtimeconfig.json
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram.runtimeconfig.dev.json
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram.dll
+/home/loup/FutureLearn-CSharp/MyFirstProgram/bin/Debug/net11.0/MyFirstProgram.pdb
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.GeneratedMSBuildEditorConfig.editorconfig
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.AssemblyInfoInputs.cache
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.AssemblyInfo.cs
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.csproj.CoreCompileInputs.cache
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.sourcelink.json
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.dll
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/refint/MyFirstProgram.dll
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.pdb
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstProgram.genruntimeconfig.cache
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/ref/MyFirstProgram.dll
+/home/loup/FutureLearn-CSharp/MyFirstProgram/obj/Debug/net11.0/MyFirstP.E5C2FA9C.Up2Date
