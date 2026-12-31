@@ -118,22 +118,22 @@ a++ (postfix)
 ++a (prefix) */
 int a = 10;
 int b = a++;
-Console.WriteLine($"{a} & {b}"); // first b is assigned to a, then a is incremented
+Console.WriteLine($"Postfix ++ a = {a} & b = {b}"); // first b is assigned to a, then a is incremented
 
 int a2 = 10;
 int b2 = ++a2;
-Console.WriteLine($"{a2} & {b2}"); // first a is incremented, then is assigned to b
+Console.WriteLine($"Prefix ++ a = {a2} & b = {b2}"); // first a is incremented, then is assigned to b
 
 /* -- (decrement)
 a-- (postfix)
 --a (prefix) */
 int a3 = 10;
 int b3 = a3--;
-Console.WriteLine($"{a3} & {b3}"); // same but reversed
+Console.WriteLine($"Postfix -- a = {a3} & b = {b3}"); // same but reversed
 
 int a4 = 10;
 int b4 = --a4;
-Console.WriteLine($"{a4} & {b4}"); // same but reversed
+Console.WriteLine($"Prefix -- a = {a4} & b = {b4}"); // same but reversed
 
 // Conditional operators (with true and false)
 // && (AND): a && b 
